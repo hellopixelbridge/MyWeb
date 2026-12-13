@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore six handpicked destinations and plan a personal itinerary with Wayfare, an independent travel agency.">
+  <title>Wayfare — Tailor-made travel</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#destinations" class="skip-link">Skip to destinations</a>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="headline">
+      <header class="site-header wrap">
+        <a class="brand" href="#home" aria-label="Wayfare home">Wayfare</a>
+        <nav aria-label="Main navigation">
+          <a href="#home" aria-current="page">Home</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#about">About us</a>
+          <a href="#faq">FAQs</a>
+        </nav>
+        <a class="button outline" href="#contact">Plan a trip <span class="arrow diagonal" aria-hidden="true"></span></a>
+      </header>
+
+      <div class="intro wrap">
+        <h1 id="headline">Find your<br>next <em>escape.</em></h1>
+        <p>Handpicked stays, local guides, and tailor-made trips built around the way you travel.</p>
+        <a class="button" href="#destinations">Explore destinations <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+
+      <!-- Native radio controls support both the arrow keys and the on-screen arrows. -->
+      <div class="gallery wrap" role="group" aria-label="Featured places">
+        <input class="visually-hidden" type="radio" name="scene" id="islands" aria-label="Phi Phi Islands, Thailand" checked>
+        <figure class="scene">
+          <figcaption>Phi Phi Islands, Thailand</figcaption>
+          <img src="https://images.unsplash.com/photo-1534008897995-27a23e859048?auto=format&amp;fit=crop&amp;w=2200&amp;q=85"
+               alt="Boats in the turquoise waters of Maya Bay between limestone cliffs" fetchpriority="high">
+          <div class="controls" aria-hidden="true">
+            <span class="counter">01 <span class="track"></span> 03</span>
+            <label for="dunes"><span class="arrow back"></span></label>
+            <label for="coast"><span class="arrow"></span></label>
+          </div>
+        </figure>
+
+        <input class="visually-hidden" type="radio" name="scene" id="coast" aria-label="Positano, Italy">
+        <figure class="scene">
+          <figcaption>Positano, Italy</figcaption>
+          <img src="https://images.unsplash.com/photo-1696881807583-60e7ff5ab2b0?auto=format&amp;fit=crop&amp;w=2000&amp;q=82"
+               alt="Positano's pastel houses overlooking the sea at sunset" fetchpriority="low">
+          <div class="controls" aria-hidden="true">
+            <span class="counter">02 <span class="track"></span> 03</span>
+            <label for="islands"><span class="arrow back"></span></label>
+            <label for="dunes"><span class="arrow"></span></label>
+          </div>
+        </figure>
+
+        <input class="visually-hidden" type="radio" name="scene" id="dunes" aria-label="Merzouga, Morocco">
+        <figure class="scene">
+          <figcaption>Merzouga, Morocco</figcaption>
+          <img src="https://images.unsplash.com/photo-1796479629555-1c32310b9e19?auto=format&amp;fit=crop&amp;w=2000&amp;q=82"
+               alt="A camel caravan crossing sunlit dunes near Merzouga" fetchpriority="low">
+          <div class="controls" aria-hidden="true">
+            <span class="counter">03 <span class="track"></span> 03</span>
+            <label for="coast"><span class="arrow back"></span></label>
+            <label for="islands"><span class="arrow"></span></label>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="destinations wrap" id="destinations" aria-labelledby="places-title">
+      <div class="section-heading">
+        <h2 id="places-title">Popular destinations</h2>
+        <div class="filters" role="group" aria-label="Filter by region">
+          <label><input class="visually-hidden" type="radio" name="region" value="all" checked>All</label>
+          <label><input class="visually-hidden" type="radio" name="region" value="asia">Asia</label>
+          <label><input class="visually-hidden" type="radio" name="region" value="europe">Europe</label>
+          <label><input class="visually-hidden" type="radio" name="region" value="africa">Africa</label>
+        </div>
+      </div>
+
+      <!-- Each destination pairs a card with its own native popover. -->
+      <div class="trips">
+        <div class="trip" data-region="asia">
+          <button type="button" class="card" popovertarget="bali">
+            <img src="https://images.unsplash.com/photo-1735991088706-08d545e36ee6?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Palm trees above the rice terraces near Ubud">
+            <span class="country">Indonesia</span>
+            <span class="place">Bali</span>
+            <span>7 days · From $1,250</span>
+            <span class="arrow diagonal" aria-hidden="true"></span>
+          </button>
+          <article id="bali" popover aria-labelledby="bali-title">
+            <button type="button" class="close" popovertarget="bali" popovertargetaction="hide" aria-label="Close Bali trip">×</button>
+            <p class="country">Indonesia · 7 days</p>
+            <h3 id="bali-title">Bali</h3>
+            <p>Walk the rice terraces near Ubud at first light, then shop a village market with a local cook. Spend your last three days swimming and watching the fishing boats come in at Jimbaran.</p>
+            <p class="price">From $1,250 per person</p>
+            <a class="button" href="mailto:hello@wayfare.example?subject=Bali%20trip">Ask about Bali <span class="arrow diagonal" aria-hidden="true"></span></a>
+          </article>
+        </div>
+
+        <div class="trip" data-region="europe">
+          <button type="button" class="card" popovertarget="amalfi">
+            <img src="https://images.unsplash.com/photo-1732316549770-cf7ef79b3f21?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Cliffside homes above the beach in Positano">
+            <span class="country">Italy</span>
+            <span class="place">Amalfi Coast</span>
+            <span>6 days · From $1,850</span>
+            <span class="arrow diagonal" aria-hidden="true"></span>
+          </button>
+          <article id="amalfi" popover aria-labelledby="amalfi-title">
+            <button type="button" class="close" popovertarget="amalfi" popovertargetaction="hide" aria-label="Close Amalfi Coast trip">×</button>
+            <p class="country">Italy · 6 days</p>
+            <h3 id="amalfi-title">Amalfi Coast</h3>
+            <p>Settle into a family-run hotel in Positano. Take the coastal ferry to Amalfi, walk through a hillside lemon grove, and linger over lunch on a terrace in Ravello.</p>
+            <p class="price">From $1,850 per person</p>
+            <a class="button" href="mailto:hello@wayfare.example?subject=Amalfi%20Coast%20trip">Ask about Amalfi <span class="arrow diagonal" aria-hidden="true"></span></a>
+          </article>
+        </div>
+
+        <div class="trip" data-region="asia">
+          <button type="button" class="card" popovertarget="kyoto">
+            <img src="https://images.unsplash.com/photo-1624253321171-1be53e12f5f4?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Kyoto's Yasaka Pagoda at sunset">
+            <span class="country">Japan</span>
+            <span class="place">Kyoto</span>
+            <span>5 days · From $1,480</span>
+            <span class="arrow diagonal" aria-hidden="true"></span>
+          </button>
+          <article id="kyoto" popover aria-labelledby="kyoto-title">
+            <button type="button" class="close" popovertarget="kyoto" popovertargetaction="hide" aria-label="Close Kyoto trip">×</button>
+            <p class="country">Japan · 5 days</p>
+            <h3 id="kyoto-title">Kyoto</h3>
+            <p>Wander the wooden lanes of Higashiyama before the shops open. Meet a potter in their workshop, try whisking matcha, and spend an afternoon in the gardens of Arashiyama.</p>
+            <p class="price">From $1,480 per person</p>
+            <a class="button" href="mailto:hello@wayfare.example?subject=Kyoto%20trip">Ask about Kyoto <span class="arrow diagonal" aria-hidden="true"></span></a>
+          </article>
+        </div>
+
+        <div class="trip" data-region="africa">
+          <button type="button" class="card" popovertarget="sahara">
+            <img src="https://images.unsplash.com/photo-1779032369221-5a0861a3534e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Camels crossing the orange dunes of Morocco" loading="lazy">
+            <span class="country">Morocco</span>
+            <span class="place">The Sahara</span>
+            <span>8 days · From $1,640</span>
+            <span class="arrow diagonal" aria-hidden="true"></span>
+          </button>
+          <article id="sahara" popover aria-labelledby="sahara-title">
+            <button type="button" class="close" popovertarget="sahara" popovertargetaction="hide" aria-label="Close Sahara trip">×</button>
+            <p class="country">Morocco · 8 days</p>
+            <h3 id="sahara-title">The Sahara</h3>
+            <p>Start in the souks of Marrakech and cross the High Atlas with a private driver. Spend two nights near Merzouga, sharing dinner at camp and walking the dunes at sunrise.</p>
+            <p class="price">From $1,640 per person</p>
+            <a class="button" href="mailto:hello@wayfare.example?subject=Sahara%20trip">Ask about Morocco <span class="arrow diagonal" aria-hidden="true"></span></a>
+          </article>
+        </div>
+
+        <div class="trip" data-region="asia">
+          <button type="button" class="card" popovertarget="phi-phi">
+            <img src="https://images.unsplash.com/photo-1755564662325-a84a76c742ba?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Longtail boats on clear water beneath limestone cliffs" loading="lazy">
+            <span class="country">Thailand</span>
+            <span class="place">Phi Phi Islands</span>
+            <span>6 days · From $1,190</span>
+            <span class="arrow diagonal" aria-hidden="true"></span>
+          </button>
+          <article id="phi-phi" popover aria-labelledby="phi-phi-title">
+            <button type="button" class="close" popovertarget="phi-phi" popovertargetaction="hide" aria-label="Close Phi Phi Islands trip">×</button>
+            <p class="country">Thailand · 6 days</p>
+            <h3 id="phi-phi-title">Phi Phi Islands</h3>
+            <p>Begin on the coast of Krabi, then take a ferry to Phi Phi Don. Join a local boat captain for a morning on the water and leave the next day free for snorkeling or a slow beach lunch.</p>
+            <p class="price">From $1,190 per person</p>
+            <a class="button" href="mailto:hello@wayfare.example?subject=Phi%20Phi%20Islands%20trip">Ask about Thailand <span class="arrow diagonal" aria-hidden="true"></span></a>
+          </article>
+        </div>
+
+        <div class="trip" data-region="europe">
+          <button type="button" class="card" popovertarget="alps">
+            <img src="https://images.unsplash.com/photo-1780314332097-fa770b33ed7f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Lauterbrunnen village beneath the Swiss Alps" loading="lazy">
+            <span class="country">Switzerland</span>
+            <span class="place">Swiss Alps</span>
+            <span>7 days · From $2,390</span>
+            <span class="arrow diagonal" aria-hidden="true"></span>
+          </button>
+          <article id="alps" popover aria-labelledby="alps-title">
+            <button type="button" class="close" popovertarget="alps" popovertargetaction="hide" aria-label="Close Swiss Alps trip">×</button>
+            <p class="country">Switzerland · 7 days</p>
+            <h3 id="alps-title">Swiss Alps</h3>
+            <p>Ride the train into the Lauterbrunnen valley. Follow the waterfall trails with a mountain guide, stay in the car-free village of Wengen, and picnic above the valley in Mürren.</p>
+            <p class="price">From $2,390 per person</p>
+            <a class="button" href="mailto:hello@wayfare.example?subject=Swiss%20Alps%20trip">Ask about the Alps <span class="arrow diagonal" aria-hidden="true"></span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <img src="https://images.unsplash.com/photo-1773737847436-044ab59a80c9?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+             alt="View from the bow of a flower-decorated longtail boat in Thailand" loading="lazy">
+        <div>
+          <p class="country">About Wayfare</p>
+          <h2 id="about-title">A trip at <em>your pace.</em></h2>
+          <p>Some travelers want to be first on the trail. Others want a second coffee and a table with a view. We start by asking what a good day away looks like to you.</p>
+          <p>Our small team works with local guides and independent hosts to plan your stays, transfers, and days out. One travel planner stays with you from the first email to the journey home.</p>
+          <a href="#contact" class="text-link">Contact a planner <span class="arrow diagonal" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq wrap" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Travel FAQs</h2>
+      <div>
+        <details>
+          <summary>How do I start planning?</summary>
+          <p><a href="#contact">Email us</a> with your dates, group size, and budget. Your planner will suggest a route and send you a quote to review before you book.</p>
+        </details>
+        <details>
+          <summary>What do the prices include?</summary>
+          <p>Starting prices are estimates in US dollars per person, based on two people sharing a room. They cover accommodation, local transfers, and guided activities in the itinerary. International flights and travel insurance are separate.</p>
+        </details>
+        <details>
+          <summary>Can I change a suggested itinerary?</summary>
+          <p>Yes. Add a few nights, swap a hotel, or make space for a particular experience. We’ll adjust the route and price together before you confirm.</p>
+        </details>
+        <details>
+          <summary>Can I travel solo?</summary>
+          <p>Yes. Tell us which activities you’d enjoy with a guide and where you’d like time to yourself. Your quote will include a private room.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Replace the sample address in every mailto link before publishing. -->
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Where to <em>next?</em></h2>
+      <p>Tell us where you’d like to go, when, and who’s coming along.</p>
+      <a class="button" href="mailto:hello@wayfare.example?subject=Plan%20my%20trip">hello@wayfare.example <span class="arrow diagonal" aria-hidden="true"></span></a>
+      <div class="footer-bar">
+        <a class="brand" href="#home">Wayfare</a>
+        <small>© 2026 Wayfare</small>
+        <a class="text-link" href="#home">Back to top <span class="arrow up" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Unsplash photo credits in page order
+    Humphrey M             https://unsplash.com/photos/TejFa7VW5e4
+    Kristijan Nikodinovski https://unsplash.com/photos/IuvZ3QXgwXQ
+    Rafael Peier           https://unsplash.com/photos/5e6sP-L_7Ok
+    Niels Baars            https://unsplash.com/photos/AfbFa4PBSWo
+    Fang Guo               https://unsplash.com/photos/c38UuCHNv4A
+    Roméo A.               https://unsplash.com/photos/SlIl9eZjWUc
+    Mehdi El marouazi      https://unsplash.com/photos/AGA5j_XKXfw
+    Aleks Habarovs         https://unsplash.com/photos/h07upO-SveU
+    Georgi Kalaydzhiev     https://unsplash.com/photos/wPfeq6CjzHs
+    Christopher Yiu Chung  https://unsplash.com/photos/lGb8lOsToWc
+  -->
+</body>
+</html>
